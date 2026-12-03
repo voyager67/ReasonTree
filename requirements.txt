@@ -1,0 +1,4 @@
+# The core runtime uses only the Python standard library.
+# Optional local browser/API dependencies:
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1

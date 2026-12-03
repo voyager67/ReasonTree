@@ -1,0 +1,14 @@
+{
+  "problem": "Implement solve(values) to return the sum of the supplied integers.",
+  "entry_point": "solve",
+  "test_cases": [
+    {"args": [[1, 2, 3]], "expected": 6},
+    {"args": [[]], "expected": 0},
+    {"args": [[-2, 5]], "expected": 3}
+  ],
+  "image": "python:3.12-slim",
+  "wall_time_seconds": 8,
+  "cpu_seconds": 3,
+  "memory_mb": 512,
+  "pids_limit": 32
+}

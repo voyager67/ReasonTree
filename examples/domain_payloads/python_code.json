@@ -1,0 +1,1 @@
+{"problem": "Implement factorial(n)", "test_cases": [{"args": [1], "expected": 1}, {"args": [5], "expected": 120}, {"args": [7], "expected": 5040}]}

@@ -1,0 +1,7 @@
+{
+  "default": {},
+  "no_diversity": {"candidate_ranking": "score", "diversity_weight": 0.0},
+  "task_value": {"value_estimator": "task"},
+  "max_backup": {"backup_policy": "max"},
+  "sample_rollout": {"rollout_policy": "sample"}
+}

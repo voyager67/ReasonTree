@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reasontree"
+version = "0.5.0"
+description = "A local-first, model-agnostic Tree-of-Thought search, verification and research framework."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ReasonTree contributors" }]
+keywords = ["tree-of-thought", "reasoning", "llm", "mcts", "beam-search", "search-algorithms", "model-agnostic", "verification", "research-software", "benchmarking"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Framework :: FastAPI",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110,<1", "uvicorn[standard]>=0.27,<1"]
+local-transformers = ["torch>=2.2", "transformers>=4.45", "accelerate>=0.29"]
+quantization = ["bitsandbytes>=0.43"]
+dev = ["pytest>=8,<9", "ruff>=0.5,<1", "mypy>=1.10,<2", "httpx2>=2.14,<2.15"]
+
+[project.scripts]
+reasontree = "reasontree.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+ignore_missing_imports = true
+warn_unused_ignores = true
+files = ["src/reasontree"]
+
+[tool.setuptools.package-data]
+reasontree = ["web/*.html", "py.typed"]

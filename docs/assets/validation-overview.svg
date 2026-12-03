@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-label="ReasonTree v0.5.0 Verification and Release Matrix">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1320"/>
+      <stop offset="55%" stop-color="#090c12"/>
+      <stop offset="100%" stop-color="#141128"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#131c29"/>
+      <stop offset="100%" stop-color="#0e1520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#69d9e5"/>
+      <stop offset="100%" stop-color="#7ce0b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1120" height="360" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="358" rx="17" fill="none" stroke="#253246" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" fill="#69d9e5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="2.2">RELEASE VALIDATION · REASONTREE v0.5.0</text>
+  <text x="36" y="76" fill="#eaf0f8" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="25" font-weight="750">Verified Cross-Platform Runtime &amp; Quality Gates</text>
+  <rect x="860" y="34" width="224" height="32" rx="16" fill="#14251f" stroke="#345c4f"/>
+  <circle cx="880" cy="50" r="4.5" fill="#7ce0b0"/>
+  <text x="893" y="54" fill="#7ce0b0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12" font-weight="700">Windows 11 · Linux · macOS</text>
+
+  <!-- Row 1: 4 KPI Cards -->
+  <!-- Card 1 -->
+  <rect x="36" y="102" width="248" height="106" rx="12" fill="url(#card)" stroke="#253246"/>
+  <text x="54" y="128" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">REGRESSION SUITE</text>
+  <text x="54" y="166" fill="#7ce0b0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="32" font-weight="800">217 / 217</text>
+  <text x="54" y="191" fill="#8b9bb0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">Passed · 1 Docker test skipped</text>
+
+  <!-- Card 2 -->
+  <rect x="304" y="102" width="248" height="106" rx="12" fill="url(#card)" stroke="#253246"/>
+  <text x="322" y="128" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">STATIC TYPE CHECK</text>
+  <text x="322" y="166" fill="#69d9e5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="32" font-weight="800">0 issues</text>
+  <text x="322" y="191" fill="#8b9bb0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">mypy across all 43 source files</text>
+
+  <!-- Card 3 -->
+  <rect x="572" y="102" width="248" height="106" rx="12" fill="url(#card)" stroke="#253246"/>
+  <text x="590" y="128" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">LINT &amp; PACKAGING</text>
+  <text x="590" y="166" fill="#a995ff" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="32" font-weight="800">Clean</text>
+  <text x="590" y="191" fill="#8b9bb0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">ruff 0 errors · wheel built cleanly</text>
+
+  <!-- Card 4 -->
+  <rect x="840" y="102" width="244" height="106" rx="12" fill="url(#card)" stroke="#253246"/>
+  <text x="858" y="128" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="11" font-weight="600" letter-spacing="1">DOMAIN VERIFIERS</text>
+  <text x="858" y="166" fill="#f3c779" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="32" font-weight="800">10 built-in</text>
+  <text x="858" y="191" fill="#8b9bb0" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">Exact rational, logic, AST &amp; Docker</text>
+
+  <!-- Row 2: 3 Architecture / Security Highlights -->
+  <rect x="36" y="226" width="336" height="102" rx="12" fill="#101824" stroke="#223144"/>
+  <rect x="36" y="226" width="336" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="54" y="256" fill="#eaf0f8" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="700">Loopback-Enforced Local API</text>
+  <text x="54" y="278" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">Verifies both client IP and Host header;</text>
+  <text x="54" y="297" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">CLI refuses non-loopback --host binding.</text>
+
+  <rect x="392" y="226" width="336" height="102" rx="12" fill="#101824" stroke="#223144"/>
+  <rect x="392" y="226" width="336" height="3" rx="1.5" fill="#a995ff"/>
+  <text x="410" y="256" fill="#eaf0f8" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="700">Live Provider &amp; Recovery Flow</text>
+  <text x="410" y="278" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">Automatic retry/backoff, atomic checkpoints,</text>
+  <text x="410" y="297" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">cycle-safe resume, and live UI error surfacing.</text>
+
+  <rect x="748" y="226" width="336" height="102" rx="12" fill="#101824" stroke="#223144"/>
+  <rect x="748" y="226" width="336" height="3" rx="1.5" fill="#f3c779"/>
+  <text x="766" y="256" fill="#eaf0f8" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="14" font-weight="700">Zero-Dependency Core Runtime</text>
+  <text x="766" y="278" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">Pure Python stdlib core; optional [api] and</text>
+  <text x="766" y="297" fill="#91a0b5" font-family="Inter,Segoe UI,system-ui,sans-serif" font-size="12">[local-transformers] extras; no telemetry.</text>
+</svg>

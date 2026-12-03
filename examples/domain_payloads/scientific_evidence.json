@@ -1,0 +1,1 @@
+{"question": "Calculate average speed from a supplied measurement", "evidence": [{"id": "measurement-1", "description": "Recorded observation", "facts": {"distance_m": 100, "time_s": 20}}]}
